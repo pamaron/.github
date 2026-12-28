@@ -14,7 +14,7 @@
   </picture>
 </a>
 
-<br><br>
+<br>
 
 **Pamaron is an agentic software company.** We build each business an operating system of its own, shaped around how it already works.
 
