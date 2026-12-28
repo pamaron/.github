@@ -1,5 +1,14 @@
 <a href="https://pamaron.com">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="pamaron-dark.svg">
+    <img src="pamaron-light.svg" width="100%" alt="Pamaron">
+  </picture>
+</a>
+
+<br>
+
+<a href="https://pamaron.com">
+  <picture>
     <source media="(max-width: 640px)" srcset="banner-phone.svg">
     <img src="banner.svg" width="100%" alt="Pamaron. How malleable is your software? The same ten blocks rearrange into systems for hotels, medicine companies, garment factories and deliveries.">
   </picture>
@@ -23,21 +32,5 @@
 - **[See where Sri Lanka’s software jobs are heading](https://jobs.pamaron.com)**, counted from open jobs.
 
 <br>
-
-```text
-pamaronpamaronpamar
-pamaronpamaronpamaronp
-pamaronpamaronpamaronpam
-pamaron        amaronpam
-pamaron         maronpam
-pamaron        amaronpam
-pamaronpamaronpamaronpam
-pamaronpamaronpamaronp
-pamaronpamaronpamar
-pamaron              #####
-pamaron              #####
-pamaron
-pamaron
-```
 
 [pamaron.com](https://pamaron.com) · [Blog](https://pamaron.com/blog) · [Careers](https://pamaron.com/careers) · [Talk to us](https://pamaron.com/contact)
