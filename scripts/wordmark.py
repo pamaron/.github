@@ -20,6 +20,9 @@ OUT = Path(__file__).resolve().parents[1] / 'profile'
 COLUMNS, SIZE, ADVANCE, LINE = 156, 10, 6, 9
 EDGES, FULL = " .,:;'`-_~\"^=+*!/\\|()<>LTYJ7", '#'
 SX, SY = 6, 9  # Samples in each cell.
+# The top half is solid, and the bottom half fades into the page.
+FADE = ('<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".42" stop-color="{colour}"/>'
+        '<stop offset=".72" stop-color="{colour}" stop-opacity=".42"/><stop offset="1" stop-color="{colour}" stop-opacity=".04"/></linearGradient>')
 
 
 def plain(font):
@@ -80,4 +83,4 @@ for row, line in enumerate(lines):
         if letter != ' ':
             glyphs[cmap[ord(letter)]].draw(TransformPen(path, (scale, 0, 0, -scale, column * ADVANCE, row * LINE + 7.6)))
 for theme, colour in {'light': '#1f2328', 'dark': '#f0f6fc'}.items():
-    (OUT / f'pamaron-{theme}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {COLUMNS * ADVANCE} {rows * LINE}" role="img" aria-label="Pamaron"><path fill="{colour}" d="{path.getCommands()}"/></svg>\n')
+    (OUT / f'pamaron-{theme}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {COLUMNS * ADVANCE} {rows * LINE}" role="img" aria-label="Pamaron">{FADE.format(colour=colour)}<path fill="url(#fade)" d="{path.getCommands()}"/></svg>\n')
